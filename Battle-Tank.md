@@ -1,4 +1,5 @@
 ![](https://upload.wikimedia.org/wikipedia/ru/thumb/b/ba/Battle_City_Screenshot.jpg/250px-Battle_City_Screenshot.jpg)
+
 Жанр: Аркада
 Режимы игры: Одиночная игра, Кооперативная игра
 Управление: Клавиатура, Геймпад, Сенсорное.
